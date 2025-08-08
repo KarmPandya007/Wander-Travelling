@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@keyframes slideDown {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translateY(-50%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.animate-slideDown {
+    animation: slideDown 1s ease-in-out;
+}
+
+.nav-link {
+    animation: slideDown 0.5s ease-in-out;
+    color: rgb(3, 3, 214);
+}
+
+@keyframes slideLeft{
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideRight{
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.animate-slideLeft{
+    animation: slideLeft 1s ease-in-out;
+}
+
+.animate-slideRight{
+    animation: slideRight 1s ease-in-out;
+}
